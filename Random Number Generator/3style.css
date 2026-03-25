@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+}
+
+#myBtn{
+    font-size: 3em;
+    padding: 5px 20px;
+    border-radius: 10px;
+    border-color: rgb(185, 69, 88);
+    background-color: rgb(244, 103, 126);
+    color: rgb(141, 13, 35);
+}
+
+#myRan{
+    font-size: 2em;
+}

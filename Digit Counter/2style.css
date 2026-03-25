@@ -1,0 +1,27 @@
+#digitCnt{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+#btnControls{
+    text-align: center;
+
+}
+
+.btn{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgb(104, 104, 223);
+    border-color: rgb(75, 75, 226);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-colour 0.25s;
+}
+
+.btn:hover{
+    background-color: rgb(124, 124, 225);
+}
